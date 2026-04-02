@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сайт вчителя інформатики Бичевої Ксенії</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-page">
+
+<header class="main-header">
+  <h1 class="logo">Сайт вчителя інформатики Бичевої Ксенії</h1>
+
+  <div class="banner">
+    <img src="https://i.pinimg.com/1200x/f1/21/92/f12192b32a6df297c22980166b330080.jpg" alt="Фото класу">
+    <div class="banner-text">
+      <h2>Навчайся цікаво та сучасно!</h2>
+
+      <div class="quick-buttons">
+        <a href="tests.html" class="btn">Тести</a>
+        <a href="books.html" class="btn">Підручники</a>
+        <a href="videos.html" class="btn">Відеоуроки</a>
+        <a href="materials.html" class="btn">Матеріали</a>
+        <a href="author.html" class="btn">Про автора</a>
+
+        <div class="dropdown">
+  <button type="button" class="btn dropdown-btn">Педагогічна практика</button>
+  <div class="dropdown-content">
+
+<div class="submenu">
+  <a href="#" class="submenu-link">Практика ЗЗСО</a>
+  <div class="submenu-content">
+    <a href="zagalna.html">Загальна інформація</a>
+    <a href="konspekti.html">Плани-конспекти уроків</a>
+    <a href="planuvanya.html">Календарні планування</a>
+  </div>
+</div>
+
+    <a href="praktika_zpo.html">Практика №2</a>
+    <a href="practice3.html">Практика №3</a>
+  </div>
+</div>
+
+    <a href="contacts.html" class="btn">Контакти</a>
+  </div>
+</header>
+
+<!-- КОРОТКИЙ ОПИС -->
+<section class="intro">
+  <h2>Ласкаво просимо!</h2>
+  <p>
+    Вітаю вас на моєму сайті!  
+    Тут зібрано навчальні матеріали, відеоуроки, тести та цікаві ресурси для учнів і вчителів.  
+    Мета сайту — зробити вивчення інформатики легким, сучасним і захопливим!
+  </p>
+</section>
+
+<!-- ЦІКАВІ ФАКТИ -->
+<section class="facts">
+  <h2>💡 Цікаві факти з інформатики</h2>
+  <div class="facts-grid">
+    <div class="fact">💻 Перший комп’ютер ENIAC важив понад 27 тонн!</div>
+    <div class="fact">🧮 Слово “алгоритм” походить від імені математика аль-Хорезмі.</div>
+    <div class="fact">🌐 Перший веб-сайт з’явився у 1991 році — його створив Тім Бернерс-Лі.</div>
+    <div class="fact">🖥️ Перша комп’ютерна миша була зроблена з дерева!</div>
+  </div>
+</section>
+
+<!-- ПРО АВТОРА -->
+<section class="about-author">
+  <h2>👩‍💻 Про автора сайту</h2>
+
+  <div class="author-content" style="display: flex; align-items: center; gap: 20px; margin-top: 20px;">
+    <div class="author-photo">
+      <img src="photo_2025-10-17_17-18-26.jpg" alt="Фото автора"
+           style="width: 220px; height: 220px; border-radius: 50%; object-fit: cover;
+                  box-shadow: 0 4px 12px rgba(0,0,0,0.25); border: 4px solid #fff;">
+    </div>
+
+    <div class="author-info">
+      <p>Вітаю! Мене звати <strong>Ксенія Бичева</strong>, я вчитель інформатики.</p>
+      <p>Мій сайт створений для учнів та вчителів, щоб зробити навчання сучасним, зручним і цікавим.</p>
+      <p>Я люблю поєднувати технології та креативність, щоб допомогти кожному учню розкрити свій потенціал.</p>
+
+      <p>
+        📧 <b>Пошта:</b> <a href="mailto:kseniia637@gmail.com">kseniia637@gmail.com</a><br>
+        💬 <b>Telegram:</b> <a href="https://t.me/Ksenovoks" target="_blank">@Ksenovoks</a><br>
+        📸 <b>Instagram:</b>
+        <a href="https://www.instagram.com/invites/contact/?utm_source=ig_contact_invite&utm_medium=copy_link&utm_content=ptj59wg"
+           target="_blank">Перейти</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ФУТЕР -->
+<footer class="main-footer">
+  <p>Сайт вчителя інформатики Бичевої Ксенії</p>
+</footer>
+
+<!-- КНОПКА ВГОРУ -->
+<div class="side-scroll-button" id="scrollToTopBtn">
+  <img src="https://i.pinimg.com/736x/60/a4/3b/60a43ba8aae8e556cff331f49bf62480.jpg" alt="Вгору">
+  <span>Вгору</span>
+</div>
+
+<!-- JS -->
+<script>
+  const scrollBtn = document.getElementById("scrollToTopBtn");
+
+  window.addEventListener("scroll", function () {
+    if (window.scrollY > 300) {
+      scrollBtn.classList.add("show");
+    } else {
+      scrollBtn.classList.remove("show");
+    }
+  });
+
+  scrollBtn.addEventListener("click", function () {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+</script>
+
+</body>
+</html>
