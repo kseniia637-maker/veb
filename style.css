@@ -1051,3 +1051,59 @@ html {
 .practice-table tr:hover {
   background-color: #fff;
 }
+/* Навігація з клавіатури */
+.quick-buttons .dropdown:focus-within .dropdown-content,
+.quick-buttons .submenu:focus-within .submenu-content { display: block; }
+@media (max-width: 700px) { .quick-buttons .submenu-content { position: static; min-width: 0; } }
+
+.lab-quiz fieldset{border:1px solid #e7a9c1;border-radius:12px;padding:16px;margin:16px 0;text-align:left}.lab-quiz label{display:block;padding:7px}.lab-quiz legend{font-weight:bold}.lab-quiz button{cursor:pointer}.lab-links{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}.lab-table{width:100%;border-collapse:collapse}.lab-table td,.lab-table th{border:1px solid #e7a9c1;padding:10px;text-align:left}.lab-table th{background:#fce5ee}
+
+/* Keep all navigation buttons visible on the home page. */
+body.home-page .quick-buttons { flex-wrap: wrap; max-width: 100%; }
+body.home-page .quick-buttons .dropdown-content a { display: block; }
+
+/* Єдина навігація та читабельні навчальні матеріали */
+body.home-page .main-header > .quick-buttons {position:relative;z-index:20;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:12px 10px 18px;margin:0;transform:none;}
+.quick-buttons .dropdown.opened > .dropdown-content {display:block;}
+.quick-buttons .dropdown-content {z-index:3000;}
+.main-header {overflow:visible!important;position:relative;z-index:20;}
+.study-page {max-width:1050px;margin:35px auto;padding:30px 35px;background:#fff;border-radius:16px;box-shadow:0 3px 15px #0000000c;color:#222;line-height:1.6;}
+.study-page h1 {font-size:27px;line-height:1.3;color:#303030;margin:10px 0 20px;}
+.study-page h2 {font-size:21px;color:#333;margin:24px 0 10px;text-align:left;}
+.study-page h3 {font-size:18px;color:#333;margin:20px 0 8px;}
+.study-page p {margin:8px 0 12px;color:#222;text-align:left;white-space:normal;overflow-wrap:anywhere;}
+.study-page .crumb {font-size:14px;color:#666;margin-bottom:12px;}
+.study-page .actions {display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 24px;align-items:center;}
+.study-page .practice-table {width:100%;margin:16px 0;font-size:15px;}
+.study-page .practice-table td {text-align:left;vertical-align:middle;overflow-wrap:anywhere;}
+.study-page .practice-table th {text-align:left;}
+.study-page .practice-table td:last-child {min-width:110px;}
+.study-page .table-wrap {overflow-x:auto;}
+.study-page .doc-table {border-collapse:collapse;width:100%;margin:16px 0;font-size:14px;}
+.study-page .doc-table td,.study-page .doc-table th {border:1px solid #ccc;padding:9px;vertical-align:top;overflow-wrap:anywhere;text-align:left;}
+.study-page .doc-table th {background:#f6f6f6;font-weight:bold;}
+.study-page .slide-view {margin:22px 0;}
+.study-page .slide-view img {display:block;width:100%;height:auto;border:1px solid #ddd;border-radius:8px;}
+.study-page .slide-controls {display:flex;justify-content:space-between;align-items:center;gap:8px;margin:12px 0;}
+.study-page .quiz {display:grid;gap:16px;}
+.study-page .quiz fieldset {border:1px solid #ddd;border-radius:10px;padding:15px;margin:0;}
+.study-page .quiz legend {font-weight:600;padding:0 6px;}
+.study-page .quiz label {display:block;margin:8px 0;}
+.study-page .quiz select {font:inherit;max-width:100%;padding:7px;border:1px solid #aaa;border-radius:6px;}
+.study-page .feedback {font-weight:600;min-height:1.5em;}
+@media(max-width:700px){.study-page{margin:18px 10px;padding:20px 15px;}.study-page h1{font-size:23px;}.quick-buttons .dropdown-content{min-width:190px;max-width:90vw;}.quick-buttons .dropdown-content a{white-space:normal;}.study-page .practice-table{min-width:480px;}}
+
+/* Unified course menu, click-controlled on desktop and mobile */
+.quick-buttons .course-menu > .dropdown-content {display:none; min-width:245px;max-width:90vw;}
+.quick-buttons .course-menu.opened > .dropdown-content {display:block;}
+.quick-buttons .course-menu > .dropdown-content a {white-space:normal;}
+.study-page [id^="sr"] {scroll-margin-top:24px;}
+
+/* Навчальний розділ */
+.study-page{max-width:1080px!important;margin:32px auto!important;padding:clamp(18px,4vw,48px)!important;background:#fff!important;color:#20242a!important;border-radius:12px!important;box-shadow:0 6px 26px #162c3e12!important;font-family:Arial,sans-serif;line-height:1.7}.study-page h1{font-size:clamp(24px,3vw,34px)!important;color:#203b4b!important;line-height:1.25;margin:12px 0 26px!important}.study-page h2{color:#203b4b!important;margin-top:30px!important;border-bottom:1px solid #dce5e8;padding-bottom:7px}.study-page .pink-btn,.map-toolbar button,#map-check{background:#28586a!important;color:white!important;border:0;border-radius:7px;padding:9px 16px;cursor:pointer;text-decoration:none}.study-page .practice-table th{background:#e5eef0!important;color:#203b4b!important}.study-page .practice-table td{background:white!important;color:#222!important}.course-label{color:#426677;font-weight:700;letter-spacing:.04em}.map-layout{display:grid;grid-template-columns:2fr 1fr;gap:18px;margin:20px 0}.map-canvas{position:relative;border:1px solid #c9d6d7;border-radius:12px;overflow:hidden}.map-canvas svg{width:100%;display:block}.map-pin{position:absolute;transform:translate(-50%,-50%);border:3px solid white;color:white;background:#2c6679;border-radius:50%;width:40px;height:40px;font-weight:bold;cursor:pointer;box-shadow:0 2px 6px #0003}.map-pin[data-type=resource]{background:#ae6a32}.map-pin[data-type=support]{background:#65704b}.map-pin[hidden]{display:none!important}.map-toolbar{display:flex;flex-wrap:wrap;gap:8px}.map-toolbar button[aria-pressed=true]{outline:3px solid #e6b888}.map-info{background:#edf3f4;border-radius:12px;padding:20px}.map-info h3{margin-top:0}@media(max-width:700px){.map-layout{grid-template-columns:1fr}}
+
+/* Unified rose palette */
+.study-page h1,.study-page h2{color:#543344!important}.study-page h2{border-color:#eac4d2!important}.study-page .pink-btn{background:#ffb6c1!important;color:#543344!important;border:1px solid #df92a9!important}.study-page .practice-table th,.study-page .doc-table th{background:#ffe6ef!important;color:#543344!important}.course-label{color:#98516e!important}
+
+/* Rose course layout: full-width readable content */
+.study-page,.study-page *{box-sizing:border-box}.study-page .material-card,.study-page .study-content{width:100%!important;max-width:none!important;min-width:0!important;padding:0!important;box-shadow:none!important;border-radius:0!important;transform:none!important;background:transparent!important;text-align:left!important}.study-page .material-card:hover{transform:none!important}.study-page h1,.study-page h2,.study-page h3{overflow-wrap:break-word;text-align:left!important;color:#64344c!important}.study-page p,.study-page li{font-size:16px;line-height:1.75;word-break:normal;overflow-wrap:break-word;text-align:left!important}.study-page .table-wrap{width:100%;max-width:100%;overflow-x:auto;margin:18px 0;border:1px solid #e8b3c5;border-radius:10px}.study-page .course-table{width:100%!important;min-width:570px;table-layout:auto;border-collapse:collapse;margin:0!important;font-size:15px;line-height:1.5}.study-page .course-table th,.study-page .course-table td{padding:13px 15px!important;border:1px solid #ebc8d5!important;vertical-align:top!important;text-align:left!important;white-space:normal!important;word-break:normal!important;overflow-wrap:break-word!important;min-width:90px}.study-page .course-table th{background:#ffcad8!important;color:#64344c!important;font-weight:700}.study-page .course-table tr:nth-child(even) td{background:#fff4f7!important}.study-page .course-table tr:nth-child(odd) td{background:#fff!important}.study-page .study-extension{background:#fff3f7;border:1px solid #f0ccd9;border-radius:14px;padding:20px 24px;margin-top:28px}.study-page .study-extension h2{margin-top:0!important}.study-page .btn,.study-page .pink-btn{display:inline-block;background:#ffb6c1!important;color:#543344!important;border:1px solid #df92a9!important;white-space:normal;text-align:center;padding:10px 16px;border-radius:9px}.study-page a:not(.btn):not(.pink-btn){color:#943b65;overflow-wrap:anywhere}.study-page .slide-view img{border:1px solid #e4aabc}.study-page .slide-controls button:disabled{opacity:.45;cursor:default}@media(max-width:700px){.study-page .study-extension{padding:15px}.study-page .course-table{min-width:540px}.study-page .slide-controls{flex-wrap:wrap}}

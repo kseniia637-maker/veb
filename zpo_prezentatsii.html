@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+
+<html lang="uk">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Презентації уроків</title>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="main-header">
+<div class="quick-buttons">
+<a class="btn" href="index.html">Головна</a>
+<a class="btn" href="tests.html">Тести</a>
+<a class="btn" href="books.html">Підручники</a>
+<a class="btn" href="videos.html">Відеоуроки</a>
+<a class="btn" href="materials.html">Матеріали</a>
+<a class="btn" href="author.html">Про автора</a>
+<div class="dropdown">
+<button class="btn dropdown-btn" type="button">Педагогічна практика</button>
+<div class="dropdown-content">
+<div class="submenu">
+<a class="submenu-link" href="#">Практика ЗЗСО</a>
+<div class="submenu-content">
+<a href="zagalna.html">Загальна інформація</a>
+<a href="konspekti.html">Плани-конспекти уроків</a>
+<a href="planuvanya.html">Календарні планування</a>
+</div>
+</div>
+<div class="submenu">
+<a class="submenu-link" href="praktika_zpo.html">Практика №2 (ЗПО)</a>
+<div class="submenu-content">
+<a href="praktika_zpo.html">Загальна інформація</a>
+<a href="zpo_konspekty.html">Плани-конспекти уроків</a>
+<a href="zpo_praktychni.html">Практичні роботи</a>
+<a href="zpo_prezentatsii.html">Презентації уроків</a>
+<a href="zpo_testy.html">Тести</a>
+<a href="zpo_vyhovna.html">Виховна робота</a>
+</div>
+</div>
+<a href="practice3.html">Практика №3</a>
+</div>
+</div>
+<div class="dropdown course-menu"><button aria-expanded="false" class="btn dropdown-btn" type="button">Інформатика ▾</button><div class="dropdown-content"><a href="informatics-lectures.html">Лекції</a><a href="informatics-labs.html">Лабораторні роботи</a><a href="zfpo-practicals.html">Практичні заняття</a><a href="informatics-exercises.html">Інтерактивні вправи</a><a href="informatics-presentations.html">Презентації</a></div></div><a class="btn" href="contacts.html">Контакти</a>
+</div>
+</header>
+<main>
+<section class="materials-section">
+<h2>📊 Презентації уроків</h2>
+<p>Матеріали педагогічної практики №2.</p><div style="overflow-x:auto"><table class="practice-table"><tr><th>№</th><th>Тема уроку</th><th>Матеріал</th></tr>
+<tr><td>1</td><td>Створення форм в Access</td><td><a class="pink-btn" href="https://canva.link/dhtkoj49vhyzztv" rel="noopener noreferrer" target="_blank">Відкрити</a></td></tr>
+<tr><td>2</td><td>Впорядкування, пошук і фільтрування даних</td><td><a class="pink-btn" href="https://canva.link/4oxacu6k5gs7vc5" rel="noopener noreferrer" target="_blank">Відкрити</a></td></tr>
+<tr><td>3</td><td>Консолідація даних. Зведені таблиці</td><td><a class="pink-btn" href="https://canva.link/ywk9l9esbh565pc" rel="noopener noreferrer" target="_blank">Відкрити</a></td></tr>
+<tr><td>4</td><td>Програмні засоби для складних обчислень, аналізу даних та фінансових розрахунків</td><td><a class="pink-btn" href="https://canva.link/1zhkp3wevokls0j" rel="noopener noreferrer" target="_blank">Відкрити</a></td></tr>
+<tr><td>5</td><td>Створення звітів за однією та кількома таблицями</td><td><a class="pink-btn" href="https://canva.link/vk5vuuhkjajrvdw" rel="noopener noreferrer" target="_blank">Відкрити</a></td></tr>
+<tr><td>6</td><td>Основи статистичного аналізу в Microsoft Excel</td><td><a class="pink-btn" href="https://canva.link/l0urm43wlfcwcyf" rel="noopener noreferrer" target="_blank">Відкрити</a></td></tr>
+<tr><td>7</td><td>Запити на вибірку даних</td><td><a class="pink-btn" href="https://canva.link/ui8bzeoga3fxmgj" rel="noopener noreferrer" target="_blank">Відкрити</a></td></tr></table></div><p><a class="pink-btn" download="" href="practice2/presentations/links.docx">Завантажити список посилань (Word)</a></p>
+</section>
+</main>
+<footer class="main-footer">
+<p>Сайт вчителя інформатики Бичевої Ксенії</p>
+</footer>
+<!-- КНОПКА ВГОРУ -->
+<div class="side-scroll-button" id="scrollToTopBtn">
+<img src="https://i.pinimg.com/736x/60/a4/3b/60a43ba8aae8e556cff331f49bf62480.jpg"/>
+<span>Вгору</span>
+</div>
+<script>
+const scrollBtn = document.getElementById("scrollToTopBtn");
+
+window.addEventListener("scroll", function () {
+  if (window.scrollY > 300) {
+    scrollBtn.classList.add("show");
+  } else {
+    scrollBtn.classList.remove("show");
+  }
+});
+
+scrollBtn.addEventListener("click", function () {
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+});
+</script>
+<script defer="" src="navigation.js"></script></body>
+</html>
